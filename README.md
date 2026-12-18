@@ -4,7 +4,7 @@ A turn-based fantasy tactics roguelite. This is an early playtest build; expect 
 
 ## Play it
 
-1. **[Download Knellwood for Windows](https://github.com/bradhave94/knellwood-playtest/releases/latest/download/Knellwood-playtest.zip)** (about 600 MB).
+1. **[Download the turn-based Knellwood v0.0.29 for Windows](https://github.com/bradhave94/knellwood-playtest/releases/download/v0.0.29/Knellwood-playtest.zip)** (270 MB).
 2. Right-click the zip, choose **Extract All**, then open the extracted folder.
 3. Double-click **Knellwood.exe**.
 
